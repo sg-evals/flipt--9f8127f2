@@ -61,7 +61,7 @@ jobs:
         run: go test -race -covermode=atomic -coverprofile=coverage.txt -count=1 ./...
 
       - name: Upload Coverage
-        uses: codecov/codecov-action@v3.1.1
+        uses: codecov/codecov-action@v5.5.2
 
   database:
     name: Database Test
