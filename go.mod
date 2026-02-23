@@ -1,6 +1,6 @@
 module go.flipt.io/flipt
 
-go 1.18
+go 1.21.0
 
 require (
 	github.com/Masterminds/squirrel v1.5.3
@@ -12,7 +12,7 @@ require (
 	github.com/go-chi/cors v1.2.1
 	github.com/go-redis/cache/v8 v8.4.3
 	github.com/go-redis/redis/v8 v8.11.5
-	github.com/go-sql-driver/mysql v1.6.0
+	github.com/go-sql-driver/mysql v1.9.3
 	github.com/gofrs/uuid v4.3.0+incompatible
 	github.com/golang-migrate/migrate v3.5.4+incompatible
 	github.com/google/go-github/v32 v32.1.0
@@ -46,6 +46,7 @@ require (
 )
 
 require (
+	filippo.io/edwards25519 v1.1.0 // indirect
 	github.com/Azure/go-ansiterm v0.0.0-20210617225240-d185dfc1b5a1 // indirect
 	github.com/Microsoft/go-winio v0.5.2 // indirect
 	github.com/Microsoft/hcsshim v0.9.4 // indirect
