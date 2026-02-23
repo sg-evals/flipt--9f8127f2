@@ -56,7 +56,7 @@ jobs:
           task
 
       - name: Upload the binary
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: flipt
           path: bin/flipt
@@ -86,7 +86,7 @@ jobs:
           script: ./test/api.sh
 
       - name: Upload the log
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: api.log
           path: out.log
@@ -125,7 +125,7 @@ jobs:
           config: "redis.yml"
 
       - name: Upload the log
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: redis.log
           path: out.log
